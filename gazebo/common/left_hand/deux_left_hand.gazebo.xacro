@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+<robot name="deux_body" xmlns:xacro="http://www.ros.org/wiki/xacro" >
+
+  <xacro:macro name="deux_left_hand_gazebo" params="prefix">
+  
+    <xacro:property name="body_color" value="Gazebo/Silver" />
+
+    <xacro:macro name="Link" params="reference">
+      <gazebo reference="${reference}">
+      <material>${body_color}</material>
+        <mu1>0.2</mu1>
+        <mu2>0.2</mu2>
+        <self_collide>true</self_collide>
+      </gazebo>
+    </xacro:macro>
+
+    <xacro:macro name="SimpleTransmission" params="trans joint actuator">
+      <transmission name="${trans}">
+        <type>transmission_interface/SimpleTransmission</type>
+        <joint name="${joint}">
+          <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+        </joint>
+        <actuator name="${actuator}">
+          <mechanicalReduction>1</mechanicalReduction>
+          <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+        </actuator>
+      </transmission>
+    </xacro:macro>
+
+    <xacro:Link reference="${prefix}base_link"/>
+    <xacro:Link reference="${prefix}thumb_1"/>
+    <xacro:Link reference="${prefix}thumb_2"/>
+    <xacro:Link reference="${prefix}thumb_3"/>
+    <xacro:Link reference="${prefix}index_1"/>
+    <xacro:Link reference="${prefix}index_2"/>
+    <xacro:Link reference="${prefix}third_1"/>
+    <xacro:Link reference="${prefix}third_2"/>
+
+    <xacro:SimpleTransmission trans="${prefix}thumb_joint_1_tran" joint="${prefix}thumb_joint_1" actuator="${prefix}thumb_joint_1_actr"/>
+    <xacro:SimpleTransmission trans="${prefix}thumb_joint_2_tran" joint="${prefix}thumb_joint_2" actuator="${prefix}thumb_joint_2_actr"/>
+    <xacro:SimpleTransmission trans="${prefix}thumb_joint_3_tran" joint="${prefix}thumb_joint_3" actuator="${prefix}thumb_joint_3_actr"/>
+    <xacro:SimpleTransmission trans="${prefix}index_joint_1_tran" joint="${prefix}index_joint_1" actuator="${prefix}index_joint_1_actr"/>
+    <xacro:SimpleTransmission trans="${prefix}index_joint_2_tran" joint="${prefix}index_joint_2" actuator="${prefix}index_joint_2_actr"/>
+    <xacro:SimpleTransmission trans="${prefix}third_joint_1_tran" joint="${prefix}third_joint_1" actuator="${prefix}third_joint_1_actr"/>
+    <xacro:SimpleTransmission trans="${prefix}third_joint_2_tran" joint="${prefix}third_joint_2" actuator="${prefix}third_joint_2_actr"/>
+
+  </xacro:macro>
+</robot>

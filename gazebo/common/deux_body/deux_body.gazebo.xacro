@@ -1,0 +1,83 @@
+<?xml version="1.0" ?>
+<robot name="deux_body" xmlns:xacro="http://www.ros.org/wiki/xacro" >
+
+  <xacro:macro name="deux_body_gazebo" params="prefix">
+    <xacro:property name="body_color" value="Gazebo/Silver" />
+
+    <xacro:macro name="SimpleTransmission" params="trans joint actuator">
+      <transmission name="${trans}">
+        <type>transmission_interface/SimpleTransmission</type>
+        <joint name="${joint}">
+          <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+        </joint>
+        <actuator name="${actuator}">
+          <mechanicalReduction>1</mechanicalReduction>
+          <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+        </actuator>
+      </transmission>
+    </xacro:macro>
+
+    <xacro:macro name="Link" params="reference">
+      <gazebo reference="${reference}">
+      <material>${body_color}</material>
+        <mu1>0.2</mu1>
+        <mu2>0.2</mu2>
+        <self_collide>true</self_collide>
+      </gazebo>
+    </xacro:macro>
+
+    <xacro:Link reference="base_link"/>
+    <xacro:Link reference="lift"/>
+    <xacro:Link reference="left_arm_1"/>
+    <xacro:Link reference="left_arm_2"/>
+    <xacro:Link reference="left_arm_3"/>
+    <xacro:Link reference="left_arm_4"/>
+    <xacro:Link reference="left_arm_5"/>
+    <xacro:Link reference="left_arm_6"/>
+    <xacro:Link reference="left_arm_7"/>
+    <xacro:Link reference="left_arm_hand"/>
+    <xacro:Link reference="right_arm_1"/>
+    <xacro:Link reference="right_arm_2"/>
+    <xacro:Link reference="right_arm_3"/>
+    <xacro:Link reference="right_arm_4"/>
+    <xacro:Link reference="right_arm_5"/>
+    <xacro:Link reference="right_arm_6"/>
+    <xacro:Link reference="right_arm_7"/>
+    <xacro:Link reference="right_arm_hand"/>
+    <xacro:Link reference="front_left_steer"/>
+    <xacro:Link reference="front_right_steer"/>
+    <xacro:Link reference="rear_left_steer"/>
+    <xacro:Link reference="rear_right_steer"/>
+    <xacro:Link reference="front_left_drive"/>
+    <xacro:Link reference="front_right_drive"/>
+    <xacro:Link reference="rear_left_drive"/>
+    <xacro:Link reference="rear_right_drive"/>
+
+    <xacro:SimpleTransmission trans="lift_joint_tran" joint="lift_joint" actuator="lift_joint_actr"/>
+    <xacro:SimpleTransmission trans="arm_l_joint1_tran" joint="arm_l_joint1" actuator="arm_l_joint1_actr"/>
+    <xacro:SimpleTransmission trans="arm_l_joint2_tran" joint="arm_l_joint2" actuator="arm_l_joint2_actr"/>
+    <xacro:SimpleTransmission trans="arm_l_joint3_tran" joint="arm_l_joint3" actuator="arm_l_joint3_actr"/>
+    <xacro:SimpleTransmission trans="arm_l_joint4_tran" joint="arm_l_joint4" actuator="arm_l_joint4_actr"/>
+    <xacro:SimpleTransmission trans="arm_l_joint5_tran" joint="arm_l_joint5" actuator="arm_l_joint5_actr"/>
+    <xacro:SimpleTransmission trans="arm_l_joint6_tran" joint="arm_l_joint6" actuator="arm_l_joint6_actr"/>
+    <xacro:SimpleTransmission trans="arm_l_joint7_tran" joint="arm_l_joint7" actuator="arm_l_joint7_actr"/>
+    <xacro:SimpleTransmission trans="arm_l_hand_tran" joint="arm_l_hand" actuator="arm_l_hand_actr"/>
+    <xacro:SimpleTransmission trans="arm_r_joint1_tran" joint="arm_r_joint1" actuator="arm_r_joint1_actr"/>
+    <xacro:SimpleTransmission trans="arm_r_joint2_tran" joint="arm_r_joint2" actuator="arm_r_joint2_actr"/>
+    <xacro:SimpleTransmission trans="arm_r_joint3_tran" joint="arm_r_joint3" actuator="arm_r_joint3_actr"/>
+    <xacro:SimpleTransmission trans="arm_r_joint4_tran" joint="arm_r_joint4" actuator="arm_r_joint4_actr"/>
+    <xacro:SimpleTransmission trans="arm_r_joint5_tran" joint="arm_r_joint5" actuator="arm_r_joint5_actr"/>
+    <xacro:SimpleTransmission trans="arm_r_joint6_tran" joint="arm_r_joint6" actuator="arm_r_joint6_actr"/>
+    <xacro:SimpleTransmission trans="arm_r_joint7_tran" joint="arm_r_joint7" actuator="arm_r_joint7_actr"/>
+    <xacro:SimpleTransmission trans="arm_r_hand_tran" joint="arm_r_hand" actuator="arm_r_hand_actr"/>
+    <xacro:SimpleTransmission trans="front_left_steer_joint_tran" joint="front_left_steer_joint" actuator="front_left_steer_joint_actr"/>
+    <xacro:SimpleTransmission trans="front_right_steer_joint_tran" joint="front_right_steer_joint" actuator="front_right_steer_joint_actr"/>
+    <xacro:SimpleTransmission trans="rear_left_steer_joint_tran" joint="rear_left_steer_joint" actuator="rear_left_steer_joint_actr"/>
+    <xacro:SimpleTransmission trans="rear_right_steer_joint_tran" joint="rear_right_steer_joint" actuator="rear_right_steer_joint_actr"/>
+    <xacro:SimpleTransmission trans="front_left_drive_joint_tran" joint="front_left_drive_joint" actuator="front_left_drive_joint_actr"/>
+    <xacro:SimpleTransmission trans="front_right_drive_joint_tran" joint="front_right_drive_joint" actuator="front_right_drive_joint_actr"/>
+    <xacro:SimpleTransmission trans="rear_left_drive_joint_tran" joint="rear_left_drive_joint" actuator="rear_left_drive_joint_actr"/>
+    <xacro:SimpleTransmission trans="rear_right_drive_joint_tran" joint="rear_right_drive_joint" actuator="rear_right_drive_joint_actr"/>
+
+  </xacro:macro>
+</robot>

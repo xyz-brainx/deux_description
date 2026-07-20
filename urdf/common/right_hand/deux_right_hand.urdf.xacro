@@ -1,0 +1,283 @@
+<?xml version="1.0" ?>
+<robot name="deux_right_hand" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:arg name="meshes_dir" default="package://deux_description/meshes/common/right_hand" />
+
+  <xacro:macro name="deux_right_hand" params="prefix parent meshes_dir:=$(arg meshes_dir) *origin">
+    <xacro:include filename="$(find deux_description)/gazebo/common/right_hand/deux_right_hand.gazebo.xacro" />
+    <xacro:deux_right_hand_gazebo prefix="${prefix}" />
+
+    <joint name="${prefix}base_joint" type="fixed">
+      <xacro:insert_block name="origin" />
+      <parent link="${parent}"/>
+      <child link="${prefix}base_link"/>
+    </joint>
+
+    <link name="${prefix}base_link">
+      <inertial>
+        <origin xyz="0.004138270918858122 0.0032742257739369982 0.055593787909810344" rpy="0 0 0"/>
+        <mass value="0.542"/>
+        <inertia ixx="0.003122" iyy="0.004273" izz="0.002265" ixy="-4.4e-05" iyz="-0.000181" ixz="-4.9e-05"/>
+      </inertial>
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="${meshes_dir}/base_link.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+        <material name="silver">
+            <color rgba="0.7 0.7 0.7 1" />
+        </material>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="${meshes_dir}/base_link.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="${prefix}thumb_1">
+      <inertial>
+        <origin xyz="-0.0003769070271489733 -0.014499921676380643 -0.00982334078065527" rpy="0 0 0"/>
+        <mass value="0.011"/>
+        <inertia ixx="4e-06" iyy="3e-06" izz="4e-06" ixy="-0.0" iyz="-0.0" ixz="-0.0"/>
+      </inertial>
+      <visual>
+        <origin xyz="-0.040036 0.013091 -0.05245" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="${meshes_dir}/right_thumb_1.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+        <material name="silver">
+            <color rgba="0.7 0.7 0.7 1" />
+        </material>
+      </visual>
+      <collision>
+        <origin xyz="-0.040036 0.013091 -0.05245" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="${meshes_dir}/right_thumb_1.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="${prefix}thumb_2">
+      <inertial>
+        <origin xyz="0.010010231237740704 -0.01127657219502294 -0.00021138953618466544" rpy="0 0 0"/>
+        <mass value="0.047"/>
+        <inertia ixx="1.4e-05" iyy="6e-06" izz="1.5e-05" ixy="-0.0" iyz="-0.0" ixz="0.0"/>
+      </inertial>
+      <visual>
+        <origin xyz="-0.029836 0.042091 -0.04225" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="${meshes_dir}/right_thumb_2.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+        <material name="silver">
+            <color rgba="0.7 0.7 0.7 1" />
+        </material>
+      </visual>
+      <collision>
+        <origin xyz="-0.029836 0.042091 -0.04225" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="${meshes_dir}/right_thumb_2.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="${prefix}thumb_3">
+      <inertial>
+        <origin xyz="0.010159147893724421 -0.021722240123758674 -0.00015277752747779733" rpy="0 0 0"/>
+        <mass value="0.051"/>
+        <inertia ixx="5.5e-05" iyy="1.4e-05" izz="5.8e-05" ixy="0.0" iyz="0.0" ixz="0.0"/>
+      </inertial>
+      <visual>
+        <origin xyz="-0.029836 0.078091 -0.04225" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="${meshes_dir}/right_thumb_3.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+        <material name="silver">
+            <color rgba="0.7 0.7 0.7 1" />
+        </material>
+      </visual>
+      <collision>
+        <origin xyz="-0.029836 0.078091 -0.04225" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="${meshes_dir}/right_thumb_3.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="${prefix}index_1">
+      <inertial>
+        <origin xyz="-0.010047642042144693 -0.00029455703689694294 0.02653355227949461" rpy="0 0 0"/>
+        <mass value="0.014"/>
+        <inertia ixx="2.5e-05" iyy="2.7e-05" izz="1e-05" ixy="-0.0" iyz="-0.0" ixz="0.0"/>
+      </inertial>
+      <visual>
+        <origin xyz="-0.050735 0.012862 -0.1225" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="${meshes_dir}/right_index_1.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+        <material name="silver">
+            <color rgba="0.7 0.7 0.7 1" />
+        </material>
+      </visual>
+      <collision>
+        <origin xyz="-0.050735 0.012862 -0.1225" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="${meshes_dir}/right_index_1.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="${prefix}index_2">
+      <inertial>
+        <origin xyz="-0.010089232178469888 -2.7654670855574437e-05 0.021901107684582727" rpy="0 0 0"/>
+        <mass value="0.014"/>
+        <inertia ixx="1.4e-05" iyy="1.7e-05" izz="8e-06" ixy="-0.0" iyz="0.0" ixz="0.0"/>
+      </inertial>
+      <visual>
+        <origin xyz="-0.050735 0.012862 -0.1625" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="${meshes_dir}/right_index_2.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+        <material name="silver">
+            <color rgba="0.7 0.7 0.7 1" />
+        </material>
+      </visual>
+      <collision>
+        <origin xyz="-0.050735 0.012862 -0.1625" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="${meshes_dir}/right_index_2.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="${prefix}third_1">
+      <inertial>
+        <origin xyz="-0.00015932907468682936 -0.0002955327200740744 0.023289375233602916" rpy="0 0 0"/>
+        <mass value="0.046"/>
+        <inertia ixx="3.3e-05" iyy="9.2e-05" izz="7.4e-05" ixy="0.0" iyz="-2e-06" ixz="5e-06"/>
+      </inertial>
+      <visual>
+        <origin xyz="0.030264 0.013082 -0.1205" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="${meshes_dir}/right_third_1.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+        <material name="silver">
+            <color rgba="0.7 0.7 0.7 1" />
+        </material>
+      </visual>
+      <collision>
+        <origin xyz="0.030264 0.013082 -0.1205" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="${meshes_dir}/right_third_1.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="${prefix}third_2">
+      <inertial>
+        <origin xyz="0.017732104693429555 0.000763598688802462 0.02891018609089599" rpy="0 0 0"/>
+        <mass value="0.049"/>
+        <inertia ixx="4.3e-05" iyy="0.000167" izz="0.000135" ixy="0.0" iyz="3e-06" ixz="-1.1e-05"/>
+      </inertial>
+      <visual>
+        <origin xyz="0.030264 0.013082 -0.1565" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="${meshes_dir}/right_third_2.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+        <material name="silver">
+            <color rgba="0.7 0.7 0.7 1" />
+        </material>
+      </visual>
+      <collision>
+        <origin xyz="0.030264 0.013082 -0.1565" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="${meshes_dir}/right_third_2.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <!-- Joints -->
+    <joint name="${prefix}thumb_joint_1" type="revolute">
+      <origin xyz="0.040036 -0.013091 0.05245" rpy="0 0 0"/>
+      <parent link="${prefix}base_link"/>
+      <child link="${prefix}thumb_1"/>
+      <axis xyz="0 0 1"/>
+      <limit upper="1.570796" lower="-0.523599" effort="1000" velocity="4.8"/>
+    </joint>
+
+    <joint name="${prefix}thumb_joint_2" type="revolute">
+      <origin xyz="-0.0102 -0.029 -0.0102" rpy="0 0 0"/>
+      <parent link="${prefix}thumb_1"/>
+      <child link="${prefix}thumb_2"/>
+      <axis xyz="-1 0 0"/>
+      <limit upper="1.570796" lower="-0.610865" effort="1000" velocity="4.8"/>
+    </joint>
+
+    <joint name="${prefix}thumb_joint_3" type="revolute">
+      <origin xyz="0.0 -0.036 0.0" rpy="0 0 0"/>
+      <parent link="${prefix}thumb_2"/>
+      <child link="${prefix}thumb_3"/>
+      <axis xyz="-1 0 0"/>
+      <limit upper="1.570796" lower="-1.570796" effort="1000" velocity="4.8"/>
+    </joint>
+
+    <joint name="${prefix}index_joint_1" type="revolute">
+      <origin xyz="0.050735 -0.012862 0.1225" rpy="0 0 0"/>
+      <parent link="${prefix}base_link"/>
+      <child link="${prefix}index_1"/>
+      <axis xyz="1 0 0"/>
+      <limit upper="2.268928" lower="0.0" effort="1000" velocity="4.8"/>
+    </joint>
+
+    <joint name="${prefix}index_joint_2" type="revolute">
+      <origin xyz="0.0 0.0 0.04" rpy="0 0 0"/>
+      <parent link="${prefix}index_1"/>
+      <child link="${prefix}index_2"/>
+      <axis xyz="1 0 0"/>
+      <limit upper="1.570796" lower="-1.570796" effort="1000" velocity="4.8"/>
+    </joint>
+
+    <joint name="${prefix}third_joint_1" type="revolute">
+      <origin xyz="-0.030264 -0.013082 0.1205" rpy="0 0 0"/>
+      <parent link="${prefix}base_link"/>
+      <child link="${prefix}third_1"/>
+      <axis xyz="1 0 0"/>
+      <limit upper="2.268928" lower="0.0" effort="1000" velocity="4.8"/>
+    </joint>
+
+    <joint name="${prefix}third_joint_2" type="revolute">
+      <origin xyz="0.0 0.0 0.036" rpy="0 0 0"/>
+      <parent link="${prefix}third_1"/>
+      <child link="${prefix}third_2"/>
+      <axis xyz="1 0 0"/>
+      <limit upper="1.570796" lower="-1.570796" effort="1000" velocity="4.8"/>
+    </joint>
+
+    <!-- Camera poses -->
+    <link name="${prefix}cam_0_pose"/>
+
+    <joint name="${prefix}cam_0_joint" type="fixed">
+      <origin xyz="0.062041 0.001618 0.076899" rpy="-0.174532925199433 0 0.174532925199433"/>
+      <parent link="${prefix}base_link"/>
+      <child link="${prefix}cam_0_pose"/>
+    </joint>
+
+    <link name="${prefix}cam_1_pose"/>
+
+    <joint name="${prefix}cam_1_joint" type="fixed">
+      <origin xyz="-0.053601 -0.011587 0.049" rpy="0 0 0.872664625997165"/>
+      <parent link="${prefix}base_link"/>
+      <child link="${prefix}cam_1_pose"/>
+    </joint>
+
+  </xacro:macro>
+
+  <xacro:arg name="right_hand_standalone" default="true"/>
+  <xacro:if value="$(arg right_hand_standalone)">
+    <link name="world"/>
+    <xacro:deux_right_hand prefix="right_hand_" parent="world" meshes_dir="package://deux_description/meshes/common/right_hand">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+    </xacro:deux_right_hand>
+  </xacro:if>
+
+</robot>
