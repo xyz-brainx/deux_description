@@ -14,11 +14,11 @@
   <xacro:include filename="$(find deux_description)/urdf/common/right_hand/deux_right_hand.urdf.xacro" />
 
   <xacro:deux_left_hand prefix="left_hand_" parent="left_arm_hand" meshes_dir="${left_hand_meshes_dir}">
-    <origin xyz="0.03032 -0.02 0" rpy="3.14159 0 3.14159"/>
+    <origin xyz="0 0 0" rpy="3.14159 0 0"/>
   </xacro:deux_left_hand>
 
   <xacro:deux_right_hand prefix="right_hand_" parent="right_arm_hand" meshes_dir="${right_hand_meshes_dir}">
-    <origin xyz="0.03032 0.02 0" rpy="3.14159 0 0"/>
+    <origin xyz="0 0 0" rpy="3.14159 0 3.14159"/>
   </xacro:deux_right_hand>
 
 </robot>

@@ -6,157 +6,131 @@
 <robot name="deux_body">
   <link name="world"/>
   <gazebo reference="base_link">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="lift">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="left_arm_1">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="left_arm_2">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="left_arm_3">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="left_arm_4">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="left_arm_5">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="left_arm_6">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="left_arm_7">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="left_arm_hand">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="right_arm_1">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="right_arm_2">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="right_arm_3">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="right_arm_4">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="right_arm_5">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="right_arm_6">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="right_arm_7">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="right_arm_hand">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="front_left_steer">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="front_right_steer">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="rear_left_steer">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="rear_right_steer">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="front_left_drive">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="front_right_drive">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="rear_left_drive">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
   </gazebo>
   <gazebo reference="rear_right_drive">
-    <material>Gazebo/Silver</material>
     <mu1>0.2</mu1>
     <mu2>0.2</mu2>
     <self_collide>true</self_collide>
@@ -418,730 +392,639 @@
   </joint>
   <link name="base_link">
     <inertial>
-      <origin rpy="0 0 0" xyz="0.016009854462482792 2.641337310036533e-05 0.16189362501931184"/>
-      <mass value="50.0"/>
-      <inertia ixx="4.717026" ixy="0.001919" ixz="-0.576234" iyy="6.252014" iyz="0.000256" izz="4.918082"/>
+      <origin rpy="0 0 0" xyz="0.016009854462483 2.6413373100365e-05 0.16189362501931"/>
+      <mass value="43"/>
+      <inertia ixx="1.40240460105" ixy="0.000570532032135" ixz="-0.17131837155" iyy="1.85876719768" iyz="7.61105785443e-05" izz="1.46217994667"/>
     </inertial>
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/base_link.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/base_link.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/base_link.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/base_link.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="lift">
     <inertial>
-      <origin rpy="0 0 0" xyz="0.03309776434031121 7.970313173117307e-05 0.5015425966952323"/>
+      <origin rpy="0 0 0" xyz="0.033097764340311 7.9703131731115e-05 0.50154259669552"/>
       <mass value="7.077"/>
-      <inertia ixx="1.564074" ixy="-0.000172" ixz="-0.176383" iyy="1.534163" iyz="-0.000539" izz="0.161337"/>
+      <inertia ixx="0.37295686483912" ixy="-4.101377604407e-05" ixz="-0.042058911976621" iyy="0.36582452149502" iyz="-0.00012852572841692" izz="0.038471160381477"/>
     </inertial>
     <visual>
-      <origin rpy="0 0 0" xyz="-0.114 0.0 -0.793164"/>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/lift.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/lift.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="-0.114 0.0 -0.793164"/>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/lift.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/lift.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="left_arm_1">
     <inertial>
-      <origin rpy="0 0 0" xyz="0.0014433174362245837 0.055202144843769174 5.9790467016762605e-05"/>
-      <mass value="1.0"/>
-      <inertia ixx="0.006237" ixy="-0.000195" ixz="8e-06" iyy="0.004551" iyz="4e-06" izz="0.005267"/>
+      <origin rpy="0 0 0" xyz="0.0014433174362246 -5.9772427237547e-05 0.055202144863306"/>
+      <mass value="1.359"/>
+      <inertia ixx="0.0020565941112901" ixy="-2.6379483640856e-06" ixz="-6.429947832682e-05" iyy="0.0017367454190755" iyz="-1.3190408301461e-06" izz="0.0015006509228562"/>
     </inertial>
     <visual>
-      <origin rpy="0 0 0" xyz="-0.198 -0.1325 -1.500164"/>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_1.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_1.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="-0.198 -0.1325 -1.500164"/>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_1.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_1.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="left_arm_2">
     <inertial>
-      <origin rpy="0 0 0" xyz="0.022089399418141697 -5.3861877135769065e-05 -0.08448928265795952"/>
-      <mass value="0.5"/>
-      <inertia ixx="0.003263" ixy="1e-06" ixz="0.000719" iyy="0.003414" iyz="-1e-06" izz="0.001392"/>
+      <origin rpy="0 0 0" xyz="-5.3882269103009e-05 0.084489302248046 -0.022089399435757"/>
+      <mass value="0.66"/>
+      <inertia ixx="0.0012001638056931" ixy="3.5169152077996e-07" ixz="-3.516070824543e-07" iyy="0.00048934622680432" iyz="0.00025275857536385" izz="0.0011470809892184"/>
     </inertial>
     <visual>
-      <origin rpy="0 0 0" xyz="-0.1679 -0.1925 -1.500164"/>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_2.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_2.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="-0.1679 -0.1925 -1.500164"/>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_2.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_2.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="left_arm_3">
     <inertial>
-      <origin rpy="0 0 0" xyz="-0.00048102441684047537 0.002473702462943067 -0.08033292054265417"/>
-      <mass value="0.55"/>
-      <inertia ixx="0.00242" ixy="2e-06" ixz="2.2e-05" iyy="0.002357" iyz="-2.9e-05" izz="0.00097"/>
+      <origin rpy="0 0 0" xyz="-0.00036294056028438 -0.0039480470744424 0.10163510486781"/>
+      <mass value="0.65"/>
+      <inertia ixx="0.0017094244398679" ixy="-2.7927482418043e-07" ixz="-4.1890811110561e-06" iyy="0.0016960193224153" iyz="-4.3846481607525e-05" izz="0.00052698648404866"/>
     </inertial>
     <visual>
-      <origin rpy="0 0 0" xyz="-0.198 -0.1925 -1.368864"/>
+      <origin rpy="0 0 1.570796" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_3.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_3.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="-0.198 -0.1925 -1.368864"/>
+      <origin rpy="0 0 1.570796" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_3.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_3.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="left_arm_4">
     <inertial>
-      <origin rpy="0 0 0" xyz="-0.00031394358275985135 0.022172883330180332 -0.05341001294973946"/>
-      <mass value="0.45"/>
-      <inertia ixx="0.00271" ixy="1e-05" ixz="6e-06" iyy="0.002815" iyz="0.000263" izz="0.001152"/>
+      <origin rpy="0 0 0" xyz="-0.00034474900270762 -0.054055539811618 -0.019040243752295"/>
+      <mass value="0.712"/>
+      <inertia ixx="0.0012605377921203" ixy="2.1547633441207e-06" ixz="-2.1547675691188e-06" iyy="0.00059076468946416" iyz="-8.8344754196436e-05" izz="0.0012328851419851"/>
     </inertial>
     <visual>
-      <origin rpy="0 0 0" xyz="-0.198 -0.16695 -1.273364"/>
+      <origin rpy="0 0 -3.141593" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_4.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_4.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="-0.198 -0.16695 -1.273364"/>
+      <origin rpy="0 0 -3.141593" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_4.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_4.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="left_arm_5">
     <inertial>
-      <origin rpy="0 0 0" xyz="-0.0038890535401377158 -0.0002676487541426187 -0.047639340428614174"/>
-      <mass value="0.45"/>
-      <inertia ixx="0.001252" ixy="8e-06" ixz="1.5e-05" iyy="0.001437" iyz="-3e-06" izz="0.000993"/>
+      <origin rpy="0 0 0" xyz="-0.0038889183599039 0.00026744884939345 0.047639364812639"/>
+      <mass value="0.542"/>
+      <inertia ixx="0.00049586150113156" ixy="-3.1684467153252e-06" ixz="-5.9407278896905e-06" iyy="0.00056913175567693" iyz="-1.1882846091106e-06" izz="0.0003932831037497"/>
     </inertial>
     <visual>
-      <origin rpy="0 0 0" xyz="-0.198 -0.193 -1.175814"/>
+      <origin rpy="0 0 -1.570796" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_5.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_5.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="-0.198 -0.193 -1.175814"/>
+      <origin rpy="0 0 -1.570796" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_5.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_5.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="left_arm_6">
     <inertial>
-      <origin rpy="0 0 0" xyz="-0.030398243390879903 -0.004604976172781605 0.00014234061863716008"/>
-      <mass value="0.35"/>
-      <inertia ixx="0.000575" ixy="-2e-06" ixz="-0.0" iyy="0.000541" iyz="1.3e-05" izz="0.000612"/>
+      <origin rpy="0 0 0" xyz="-0.0046048324194785 -0.00014232521265581 0.030398177374066"/>
+      <mass value="0.408"/>
+      <inertia ixx="0.00018768741326132" ixy="-4.5100656364364e-06" ixz="6.9384379469898e-07" iyy="0.00021231920590802" iyz="1.6010746853311e-11" izz="0.00019948292004019"/>
     </inertial>
     <visual>
-      <origin rpy="0 0 0" xyz="-0.2283 -0.193 -1.057314"/>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_6.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_6.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="-0.2283 -0.193 -1.057314"/>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_6.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_6.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="left_arm_7">
     <inertial>
-      <origin rpy="0 0 0" xyz="-5.337845614683534e-07 -0.001061133588107832 -0.024295776229720234"/>
+      <origin rpy="0 0 0" xyz="-1.1673456621038e-05 0.015090668316793 0.011151154870789"/>
       <mass value="0.119"/>
-      <inertia ixx="0.000373" ixy="-0.0" ixz="-0.0" iyy="0.000323" iyz="-0.000106" izz="0.000176"/>
+      <inertia ixx="9.0841379833103e-05" ixy="9.1678123835919e-11" ixz="1.9232342236312e-12" iyy="2.1743945405814e-05" iyz="-1.4495386927759e-06" izz="0.00011016933488405"/>
     </inertial>
     <visual>
-      <origin rpy="0 0 0" xyz="-0.198 -0.213 -1.057314"/>
+      <origin rpy="0 0 0.000765" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_7.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_7.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="-0.198 -0.213 -1.057314"/>
+      <origin rpy="0 0 0.000765" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_7.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/left_arm_7.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="right_arm_1">
     <inertial>
-      <origin rpy="0 0 0" xyz="0.0014433181717513066 -0.05520215489720334 -5.9784048314970306e-05"/>
-      <mass value="1.0"/>
-      <inertia ixx="0.006237" ixy="0.000195" ixz="-8e-06" iyy="0.004551" iyz="4e-06" izz="0.005267"/>
+      <origin rpy="0 0 0" xyz="0.0014433182903644 -5.9802088096798e-05 0.055202154872187"/>
+      <mass value="1.359"/>
+      <inertia ixx="0.0020565942508322" ixy="-2.6379065175812e-06" ixz="-6.429948441374e-05" iyy="0.0017367455386385" iyz="-1.318886610681e-06" izz="0.0015006510229484"/>
     </inertial>
     <visual>
-      <origin rpy="0 0 0" xyz="-0.198 0.1325 -1.500164"/>
+      <origin rpy="0 0 -3.141593" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_1.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_1.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="-0.198 0.1325 -1.500164"/>
+      <origin rpy="0 0 -3.141593" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_1.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_1.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="right_arm_2">
     <inertial>
-      <origin rpy="0 0 0" xyz="0.02208939946245514 -5.3858855984884046e-05 -0.08448928266006228"/>
-      <mass value="0.5"/>
-      <inertia ixx="0.003263" ixy="1e-06" ixz="0.000719" iyy="0.003414" iyz="-1e-06" izz="0.001392"/>
+      <origin rpy="0 0 0" xyz="-5.3799297138696e-05 0.084489316743089 -0.022089344359718"/>
+      <mass value="0.66"/>
+      <inertia ixx="0.0012001638061524" ixy="3.5107747594964e-07" ixz="-3.5137639954399e-07" iyy="0.00048934589571469" iyz="0.00025275814570457" izz="0.0011470813198488"/>
     </inertial>
     <visual>
-      <origin rpy="0 0 0" xyz="-0.1679 0.1925 -1.500164"/>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_2.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_2.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="-0.1679 0.1925 -1.500164"/>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_2.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_2.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="right_arm_3">
     <inertial>
-      <origin rpy="0 0 0" xyz="-0.0004810338591076657 -0.002473697187012902 -0.08033294674281621"/>
-      <mass value="0.55"/>
-      <inertia ixx="0.00242" ixy="-2e-06" ixz="2.2e-05" iyy="0.002357" iyz="2.9e-05" izz="0.00097"/>
+      <origin rpy="0 0 0" xyz="-0.00036316636201109 0.0039479832876688 0.1016350283326"/>
+      <mass value="0.65"/>
+      <inertia ixx="0.0017094163639893" ixy="2.7924785844034e-07" ixz="-4.1883029017689e-06" iyy="0.001696011333459" iyz="4.3845891108351e-05" izz="0.00052698395862818"/>
     </inertial>
     <visual>
-      <origin rpy="0 0 0" xyz="-0.198 0.1925 -1.368864"/>
+      <origin rpy="0 0 1.570796" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_3.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_3.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="-0.198 0.1925 -1.368864"/>
+      <origin rpy="0 0 1.570796" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_3.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_3.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="right_arm_4">
     <inertial>
-      <origin rpy="0 0 0" xyz="-0.00031253870063374656 -0.022173443436619145 -0.05340972213053963"/>
-      <mass value="0.45"/>
-      <inertia ixx="0.00271" ixy="-1e-05" ixz="6e-06" iyy="0.002815" iyz="-0.000263" izz="0.001152"/>
+      <origin rpy="0 0 0" xyz="-0.00034538302557185 0.054055565419695 -0.019040217069764"/>
+      <mass value="0.712"/>
+      <inertia ixx="0.0012605389937958" ixy="-2.1542994720715e-06" ixz="-2.1548356948764e-06" iyy="0.00059076530690852" iyz="8.8345047454586e-05" izz="0.0012328862595884"/>
     </inertial>
     <visual>
-      <origin rpy="0 0 0" xyz="-0.198 0.16695 -1.273364"/>
+      <origin rpy="0 0 0.000008" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_4.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_4.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="-0.198 0.16695 -1.273364"/>
+      <origin rpy="0 0 0.000008" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_4.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_4.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="right_arm_5">
     <inertial>
-      <origin rpy="0 0 0" xyz="-0.0038891277199503416 0.0002698909879069733 -0.047639670351002694"/>
-      <mass value="0.45"/>
-      <inertia ixx="0.001252" ixy="-8e-06" ixz="1.5e-05" iyy="0.001437" iyz="4e-06" izz="0.000993"/>
+      <origin rpy="0 0 0" xyz="-0.0038802163973538 -0.00026967133939195 0.047640422732947"/>
+      <mass value="0.542"/>
+      <inertia ixx="0.00049585563871439" ixy="3.1686989692562e-06" ixz="-5.9602112286841e-06" iyy="0.00056912763199386" iyz="1.5836660962165e-06" izz="0.00039328251717639"/>
     </inertial>
     <visual>
-      <origin rpy="0 0 0" xyz="-0.198 0.193 -1.175814"/>
+      <origin rpy="0 0 -1.570796" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_5.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_5.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="-0.198 0.193 -1.175814"/>
+      <origin rpy="0 0 -1.570796" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_5.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_5.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="right_arm_6">
     <inertial>
-      <origin rpy="0 0 0" xyz="-0.03039824145807435 0.004605001731784408 0.0001423440886454408"/>
-      <mass value="0.35"/>
-      <inertia ixx="0.000575" ixy="2e-06" ixz="-0.0" iyy="0.000541" iyz="-1.3e-05" izz="0.000612"/>
+      <origin rpy="0 0 0" xyz="0.00014228318573913 0.004604785007155 0.030376606569734"/>
+      <mass value="0.408"/>
+      <inertia ixx="0.00021231919285307" ixy="-4.5099329910932e-06" ixz="2.4285771721634e-09" iyy="0.00018768740303686" iyz="-6.9471139896816e-07" izz="0.00019948290775949"/>
     </inertial>
     <visual>
-      <origin rpy="0 0 0" xyz="-0.2283 0.193 -1.057314"/>
+      <origin rpy="0 0 1.570796" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_6.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_6.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="-0.2283 0.193 -1.057314"/>
+      <origin rpy="0 0 1.570796" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_6.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_6.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="right_arm_7">
     <inertial>
-      <origin rpy="0 0 0" xyz="1.5670394393207943e-07 0.001061160506447223 -0.024295778280210456"/>
+      <origin rpy="0 0 0" xyz="2.4341251811527131e-05 0.015090698872682884 -0.011151207019719722"/>
       <mass value="0.119"/>
-      <inertia ixx="0.000373" ixy="-0.0" ixz="0.0" iyy="0.000323" iyz="0.000106" izz="0.000176"/>
+      <inertia ixx="9.0841377133088721e-05" ixy="-1.3659158389891458e-08" ixz="2.8055604332085031e-10" iyy="2.1743949052893349e-05" iyz="1.4495675519278469e-06" izz="0.00011016933393698491"/>
     </inertial>
     <visual>
-      <origin rpy="0 0 0" xyz="-0.198 0.213 -1.057314"/>
+      <origin rpy="3.1415926534721201 6.1926868615575725e-07 3.1412049608050014" xyz="2.4837378817055625e-11 1.2631013330274035e-07 4.2223436917742514e-07"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_7.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_7.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="-0.198 0.213 -1.057314"/>
+      <origin rpy="3.1415926534721201 6.1926868615575725e-07 3.1412049608050014" xyz="2.4837378817055625e-11 1.2631013330274035e-07 4.2223436917742514e-07"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_7.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/right_arm_7.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="front_left_steer">
     <inertial>
-      <origin rpy="0 0 0" xyz="-2.8255175976710234e-14 -6.174566760763778e-05 -0.0070575101203401575"/>
+      <origin rpy="0 0 0" xyz="-2.825517597671e-14 -6.1745667607637994e-05 0.03478248987965981"/>
       <mass value="0.567"/>
-      <inertia ixx="0.000956" ixy="-0.0" ixz="0.0" iyy="0.000718" iyz="1.8e-05" izz="0.001025"/>
+      <inertia ixx="0.000722771883224" ixy="0" ixz="0" iyy="0.000542834949953" iyz="1.36086756256e-05" izz="0.000774938473122"/>
     </inertial>
     <visual>
-      <origin rpy="0 0 0" xyz="-0.19985 -0.14035 -0.09137"/>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/front_left_steer.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/front_left_steer.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="-0.19985 -0.14035 -0.09137"/>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/front_left_steer.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/front_left_steer.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="front_right_steer">
     <inertial>
-      <origin rpy="0 0 0" xyz="-4.132805209167145e-14 -6.174566760977496e-05 -0.007057510120340893"/>
+      <origin rpy="0 0 0" xyz="-4.1328052091670998e-14 -6.1745667609746998e-05 0.034782489879659109"/>
       <mass value="0.567"/>
-      <inertia ixx="0.000956" ixy="-0.0" ixz="0.0" iyy="0.000718" iyz="1.8e-05" izz="0.001025"/>
+      <inertia ixx="0.000722771883224" ixy="0" ixz="0" iyy="0.000542834949953" iyz="1.36086756256e-05" izz="0.000774938473122"/>
     </inertial>
     <visual>
-      <origin rpy="0 0 0" xyz="-0.19985 0.14035 -0.09137"/>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/front_right_steer.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/front_right_steer.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="-0.19985 0.14035 -0.09137"/>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/front_right_steer.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/front_right_steer.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="rear_left_steer">
     <inertial>
-      <origin rpy="0 0 0" xyz="-1.6792123247455493e-14 -6.174566759437061e-05 -0.007057510120513144"/>
+      <origin rpy="0 0 0" xyz="-1.6792123247455e-14 -6.1745667594426002e-05 0.034782489879486907"/>
       <mass value="0.567"/>
-      <inertia ixx="0.000956" ixy="-0.0" ixz="0.0" iyy="0.000718" iyz="1.8e-05" izz="0.001025"/>
+      <inertia ixx="0.000722771883224" ixy="0" ixz="0" iyy="0.000542834949953" iyz="1.36086756256e-05" izz="0.000774938473122"/>
     </inertial>
     <visual>
-      <origin rpy="0 0 0" xyz="0.19985 -0.14035 -0.09137"/>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/rear_left_steer.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/rear_left_steer.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="0.19985 -0.14035 -0.09137"/>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/rear_left_steer.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/rear_left_steer.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="rear_right_steer">
     <inertial>
-      <origin rpy="0 0 0" xyz="-3.039235529911366e-14 -6.174566759661881e-05 -0.0070575101205141155"/>
+      <origin rpy="0 0 0" xyz="-3.0392355299114001e-14 -6.1745667596619004e-05 0.034782489879485907"/>
       <mass value="0.567"/>
-      <inertia ixx="0.000956" ixy="-0.0" ixz="0.0" iyy="0.000718" iyz="1.8e-05" izz="0.001025"/>
+      <inertia ixx="0.000722771883224" ixy="0" ixz="0" iyy="0.000542834949953" iyz="1.36086756256e-05" izz="0.000774938473122"/>
     </inertial>
     <visual>
-      <origin rpy="0 0 0" xyz="0.19985 0.14035 -0.09137"/>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/rear_right_steer.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/rear_right_steer.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="0.19985 0.14035 -0.09137"/>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/rear_right_steer.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/rear_right_steer.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="front_left_drive">
     <inertial>
-      <origin rpy="0 0 0" xyz="0.0001833286163948622 -0.016747884492727932 -4.999999068250327e-07"/>
+      <origin rpy="0 0 0" xyz="0.00018332861639486 -4.9996999031449461e-07 9.2115507435871352e-05"/>
       <mass value="0.248"/>
-      <inertia ixx="0.001096" ixy="0.0" ixz="-0.0" iyy="0.001943" iyz="0.0" izz="0.001103"/>
+      <inertia ixx="0.000252686261298" ixy="0" ixz="0" iyy="0.00025430013340502" iyz="6.3288620181403e-11" izz="0.00044796478622498"/>
     </inertial>
     <visual>
-      <origin rpy="0 0 0" xyz="-0.19985 -0.15719 -0.049531"/>
+      <origin rpy="1.570796 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/front_left_drive.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/front_left_drive.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="-0.19985 -0.15719 -0.049531"/>
+      <origin rpy="1.570796 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/front_left_drive.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/front_left_drive.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="front_right_drive">
     <inertial>
-      <origin rpy="0 0 0" xyz="0.00018332861638184483 -0.016747884492730028 -4.99999907525861e-07"/>
+      <origin rpy="0 0 0" xyz="0.00018332861638179 -4.999699896414146e-07 9.2115507432901506e-05"/>
       <mass value="0.248"/>
-      <inertia ixx="0.001096" ixy="0.0" ixz="-0.0" iyy="0.001943" iyz="0.0" izz="0.001103"/>
+      <inertia ixx="0.000252686261298" ixy="0" ixz="0" iyy="0.00025430013340502" iyz="6.3288620181403e-11" izz="0.00044796478622498"/>
     </inertial>
     <visual>
-      <origin rpy="0 0 0" xyz="-0.19985 0.12351 -0.049531"/>
+      <origin rpy="1.570796 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/front_right_drive.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/front_right_drive.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="-0.19985 0.12351 -0.049531"/>
+      <origin rpy="1.570796 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/front_right_drive.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/front_right_drive.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="rear_left_drive">
     <inertial>
-      <origin rpy="0 0 0" xyz="0.0001833286164062975 -0.016747884492714665 4.999999202170979e-07"/>
+      <origin rpy="0 0 0" xyz="0.00018332861640629999 -4.9996981734862454e-07 9.211550744887137e-05"/>
       <mass value="0.248"/>
-      <inertia ixx="0.001096" ixy="0.0" ixz="-0.0" iyy="0.001943" iyz="0.0" izz="0.001103"/>
+      <inertia ixx="0.000252686261298" ixy="0" ixz="0" iyy="0.00025430013340502" iyz="6.3288620181403e-11" izz="0.00044796478622498"/>
     </inertial>
     <visual>
-      <origin rpy="0 0 0" xyz="0.19985 -0.15719 -0.04953"/>
+      <origin rpy="1.570796 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/rear_left_drive.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/rear_left_drive.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="0.19985 -0.15719 -0.04953"/>
+      <origin rpy="1.570796 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/rear_left_drive.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/rear_left_drive.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="rear_right_drive">
     <inertial>
-      <origin rpy="0 0 0" xyz="0.0001833286163926695 -0.01674788449271676 4.99999919294225e-07"/>
+      <origin rpy="0 0 0" xyz="0.0001833286163927 -4.9996981644657458e-07 9.2115507446900724e-05"/>
       <mass value="0.248"/>
-      <inertia ixx="0.001096" ixy="0.0" ixz="-0.0" iyy="0.001943" iyz="0.0" izz="0.001103"/>
+      <inertia ixx="0.000252686261298" ixy="0" ixz="0" iyy="0.00025430013340502" iyz="6.3288620181403e-11" izz="0.00044796478622498"/>
     </inertial>
     <visual>
-      <origin rpy="0 0 0" xyz="0.19985 0.12351 -0.04953"/>
+      <origin rpy="1.570796 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/rear_right_drive.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/rear_right_drive.obj" scale="0.01 0.01 0.01"/>
       </geometry>
-      <material name="silver">
-        <color rgba="0.7 0.7 0.7 1"/>
-      </material>
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="0.19985 0.12351 -0.04953"/>
+      <origin rpy="1.570796 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://deux_description/meshes/common/deux_body/rear_right_drive.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://deux_description/meshes/common/deux_body/rear_right_drive.obj" scale="0.01 0.01 0.01"/>
       </geometry>
     </collision>
   </link>
   <link name="head_camera_pose"/>
   <link name="left_arm_hand"/>
   <link name="right_arm_hand"/>
-  <!-- Joints -->
   <joint name="head_camera_pose_joint" type="fixed">
-    <origin rpy="0 0 0" xyz="0.084725 -0.000031 0.639568"/>
+    <origin rpy="0 0.959931 0" xyz="0.084725 -3.1e-05 0.639568"/>
     <parent link="lift"/>
     <child link="head_camera_pose"/>
   </joint>
   <joint name="lift_joint" type="prismatic">
-    <origin rpy="0 0 0" xyz="0.114 0.0 0.793164"/>
+    <origin rpy="0 0 0" xyz="0.114 0 0.793164"/>
     <parent link="base_link"/>
     <child link="lift"/>
     <axis xyz="0 0 1"/>
-    <limit effort="800" lower="-0.65" upper="0.0" velocity="0.038"/>
+    <limit effort="800" lower="-0.65" upper="0" velocity="0.038"/>
   </joint>
-  <!-- Left Joint limit
-    J1 [-200, 80] deg     [-3.490659, 1.396263] rad
-    J2 [-183.5, 17] deg   [-3.202679, 0.296706] rad
-    J3 [-105, 105] deg    [-1.832596, 1.832596] rad
-    J4 [-14, 135] deg     [-0.244346, 2.356194] rad
-    J5 [-105, 105] deg    [-1.832596, 1.832596] rad
-    J6 [-36, 36] deg      [-0.628319, 0.628319] rad
-    J7 [-90, 90] deg      [-1.570796, 1.570796] rad
-    -->
   <joint name="arm_l_joint1" type="revolute">
-    <origin rpy="0 0 0" xyz="0.084 0.1325 0.707"/>
+    <origin rpy="-1.570796 0 0" xyz="0.084 0.1325 0.707"/>
     <parent link="lift"/>
     <child link="left_arm_1"/>
-    <axis xyz="0 1 0"/>
+    <axis xyz="0 0 1"/>
     <limit effort="40" lower="-3.490659" upper="1.396263" velocity="16.754666"/>
   </joint>
   <joint name="arm_l_joint2" type="revolute">
-    <origin rpy="0 0 0" xyz="-0.0301 0.06 0.0"/>
+    <origin rpy="0 -1.570796 0" xyz="-0.0301 0 0.06"/>
     <parent link="left_arm_1"/>
     <child link="left_arm_2"/>
-    <axis xyz="-1 0 0"/>
+    <axis xyz="0 0 1"/>
     <limit effort="40" lower="-3.202679" upper="0.296706" velocity="16.754666"/>
   </joint>
   <joint name="arm_l_joint3" type="revolute">
-    <origin rpy="0 0 0" xyz="0.0301 0.0 -0.1313"/>
+    <origin rpy="-1.570796 1.570796 0" xyz="0 0.1313 -0.0301"/>
     <parent link="left_arm_2"/>
     <child link="left_arm_3"/>
-    <axis xyz="0 0 -1"/>
+    <axis xyz="0 0 1"/>
     <limit effort="27" lower="-1.832596" upper="1.832596" velocity="5.445426"/>
   </joint>
   <joint name="arm_l_joint4" type="revolute">
-    <origin rpy="0 0 0" xyz="0.0 -0.02555 -0.0955"/>
+    <origin rpy="-1.570796 0 0" xyz="0 0.02555 0.1305"/>
     <parent link="left_arm_3"/>
     <child link="left_arm_4"/>
-    <axis xyz="0 -1 0"/>
-    <limit effort="27" lower="-0.244346" upper="2.356194" velocity="5.445426"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="27" lower="-0.244346" upper="2.094395" velocity="5.445426"/>
   </joint>
   <joint name="arm_l_joint5" type="revolute">
-    <origin rpy="0 0 0" xyz="0.0 0.02605 -0.09755"/>
+    <origin rpy="1.570796 0 0.000001" xyz="0 -0.0975 -0.02605"/>
     <parent link="left_arm_4"/>
     <child link="left_arm_5"/>
-    <axis xyz="0 0 -1"/>
+    <axis xyz="0 0 1"/>
     <limit effort="7" lower="-1.832596" upper="1.832596" velocity="20.943946"/>
   </joint>
   <joint name="arm_l_joint6" type="revolute">
-    <origin rpy="0 0 0" xyz="0.0303 0.0 -0.1185"/>
+    <origin rpy="1.570796 0 -1.570796" xyz="0.0303 0 0.1185"/>
     <parent link="left_arm_5"/>
     <child link="left_arm_6"/>
-    <axis xyz="-1 0 0"/>
-    <limit effort="7" lower="-0.628319" upper="0.628319" velocity="20.943946"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="7" lower="-1.082104" upper="0.767945" velocity="20.943946"/>
   </joint>
   <joint name="arm_l_joint7" type="revolute">
-    <origin rpy="0 0 0" xyz="-0.0303 0.02 0.0"/>
+    <origin rpy="0 1.570796 0" xyz="0.02 0 0.0303"/>
     <parent link="left_arm_6"/>
     <child link="left_arm_7"/>
-    <axis xyz="0 1 0"/>
+    <axis xyz="0 0 1"/>
     <limit effort="7" lower="-1.570796" upper="1.570796" velocity="20.943946"/>
   </joint>
   <joint name="arm_l_hand" type="fixed">
-    <origin rpy="0 0 0" xyz="-0.0303 -0.0005 -0.0595"/>
+    <origin rpy="1.5707956732052 -3.2679502073016e-13 1.3267948965381e-06" xyz="-2.1061556210178e-07 0.064501035211892 0.0054996565379044"/>
     <parent link="left_arm_7"/>
     <child link="left_arm_hand"/>
     <axis xyz="0 0 1"/>
   </joint>
-  <!-- Right Joint limit
-    J1 [-80, 200] deg     [-1.396263, 3.490659] rad
-    J2 [-17, 183.5] deg   [-0.296706, 3.202679] rad
-    J3 [-105, 105] deg    [-1.832596, 1.832596] rad
-    J4 [-135, 17] deg     [-2.356194, 0.296706] rad
-    J5 [-105, 105] deg    [-1.832596, 1.832596] rad
-    J6 [-36, 36] deg      [-0.628319, 0.628319] rad
-    J7 [-90, 90] deg      [-1.570796, 1.570796] rad
-    -->
   <joint name="arm_r_joint1" type="revolute">
-    <origin rpy="0 0 0" xyz="0.084 -0.1325 0.707"/>
+    <origin rpy="1.570796 0 0" xyz="0.084 -0.1325 0.707"/>
     <parent link="lift"/>
     <child link="right_arm_1"/>
-    <axis xyz="0 -1 0"/>
+    <axis xyz="0 0 1"/>
     <limit effort="40" lower="-1.396263" upper="3.490659" velocity="16.754666"/>
   </joint>
   <joint name="arm_r_joint2" type="revolute">
-    <origin rpy="0 0 0" xyz="-0.0301 -0.06 0.0"/>
+    <origin rpy="1.570796 1.570796 -1.570796" xyz="-0.0301 0 0.06"/>
     <parent link="right_arm_1"/>
     <child link="right_arm_2"/>
-    <axis xyz="-1 0 0"/>
+    <axis xyz="0 0 1"/>
     <limit effort="40" lower="-0.296706" upper="3.202679" velocity="16.754666"/>
   </joint>
   <joint name="arm_r_joint3" type="revolute">
-    <origin rpy="0 0 0" xyz="0.0301 0.0 -0.1313"/>
+    <origin rpy="-1.570796 1.570796 0" xyz="0 0.1313 -0.0301"/>
     <parent link="right_arm_2"/>
     <child link="right_arm_3"/>
-    <axis xyz="0 0 -1"/>
+    <axis xyz="0 0 1"/>
     <limit effort="27" lower="-1.832596" upper="1.832596" velocity="5.445426"/>
   </joint>
   <joint name="arm_r_joint4" type="revolute">
-    <origin rpy="0 0 0" xyz="0.0 0.02555 -0.0955"/>
+    <origin rpy="1.570796 0 0" xyz="0 -0.02555 0.1305"/>
     <parent link="right_arm_3"/>
     <child link="right_arm_4"/>
-    <axis xyz="0 1 0"/>
-    <limit effort="27" lower="-2.356194" upper="0.296706" velocity="5.445426"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="27" lower="-2.094395" upper="0.244346" velocity="5.445426"/>
   </joint>
   <joint name="arm_r_joint5" type="revolute">
-    <origin rpy="0 0 0" xyz="0.0 -0.02605 -0.09755"/>
+    <origin rpy="-1.570796 0 0.00019" xyz="-0.000001 0.0975 -0.02605"/>
     <parent link="right_arm_4"/>
     <child link="right_arm_5"/>
-    <axis xyz="0 0 -1"/>
+    <axis xyz="0 0 1"/>
     <limit effort="7" lower="-1.832596" upper="1.832596" velocity="20.943946"/>
   </joint>
   <joint name="arm_r_joint6" type="revolute">
-    <origin rpy="0 0 0" xyz="0.0303 0.0 -0.1185"/>
+    <origin rpy="1.570796 1.570796 -1.570796" xyz="0.0303 0 0.1185"/>
     <parent link="right_arm_5"/>
     <child link="right_arm_6"/>
-    <axis xyz="-1 0 0"/>
-    <limit effort="7" lower="-0.628319" upper="0.628319" velocity="20.943946"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="7" lower="-0.767945" upper="1.082104" velocity="20.943946"/>
   </joint>
   <joint name="arm_r_joint7" type="revolute">
-    <origin rpy="0 0 0" xyz="-0.0303 -0.02 0.0"/>
+    <origin rpy="1.568728 1.570788 3.139524" xyz="0 -0.02 0.0303"/>
     <parent link="right_arm_6"/>
     <child link="right_arm_7"/>
-    <axis xyz="0 -1 0"/>
+    <axis xyz="0 0 -1"/>
     <limit effort="7" lower="-1.570796" upper="1.570796" velocity="20.943946"/>
   </joint>
   <joint name="arm_r_hand" type="fixed">
-    <origin rpy="0 0 0" xyz="-0.0303 0.0005 -0.0595"/>
+    <origin rpy="1.5707966537104 -3.0963434865893e-07 -0.00019767318729255" xyz="3.3960920716308e-05 0.064501059500116 -0.0054997677898687"/>
     <parent link="right_arm_7"/>
     <child link="right_arm_hand"/>
     <axis xyz="0 0 1"/>
   </joint>
-  <joint name="front_left_steer_joint" type="revolute">
-    <origin rpy="0 0 0" xyz="0.19985 0.14035 0.09137"/>
+  <joint name="front_left_steer_joint" type="continuous">
+    <origin rpy="0 0 0" xyz="0.19985 0.14035 0.04953"/>
     <parent link="base_link"/>
     <child link="front_left_steer"/>
     <axis xyz="0 0 1"/>
-    <limit effort="20" lower="-1.570796" upper="1.570796" velocity="15"/>
+    <limit effort="20" velocity="15"/>
   </joint>
-  <joint name="front_right_steer_joint" type="revolute">
-    <origin rpy="0 0 0" xyz="0.19985 -0.14035 0.09137"/>
+  <joint name="front_right_steer_joint" type="continuous">
+    <origin rpy="0 0 0" xyz="0.19985 -0.14035 0.04953"/>
     <parent link="base_link"/>
     <child link="front_right_steer"/>
     <axis xyz="0 0 1"/>
-    <limit effort="20" lower="-1.570796" upper="1.570796" velocity="15"/>
+    <limit effort="20" velocity="15"/>
   </joint>
-  <joint name="rear_left_steer_joint" type="revolute">
-    <origin rpy="0 0 0" xyz="-0.19985 0.14035 0.09137"/>
+  <joint name="rear_left_steer_joint" type="continuous">
+    <origin rpy="0 0 0" xyz="-0.19985 0.14035 0.04953"/>
     <parent link="base_link"/>
     <child link="rear_left_steer"/>
     <axis xyz="0 0 1"/>
-    <limit effort="20" lower="-1.570796" upper="1.570796" velocity="15"/>
+    <limit effort="20" velocity="15"/>
   </joint>
-  <joint name="rear_right_steer_joint" type="revolute">
-    <origin rpy="0 0 0" xyz="-0.19985 -0.14035 0.09137"/>
+  <joint name="rear_right_steer_joint" type="continuous">
+    <origin rpy="0 0 0" xyz="-0.19985 -0.14035 0.04953"/>
     <parent link="base_link"/>
     <child link="rear_right_steer"/>
     <axis xyz="0 0 1"/>
-    <limit effort="20" lower="-1.570796" upper="1.570796" velocity="15"/>
+    <limit effort="20" velocity="15"/>
   </joint>
   <joint name="front_left_drive_joint" type="continuous">
-    <origin rpy="0 0 0" xyz="0.0 0.01684 -0.041839"/>
+    <origin rpy="-1.570796 0 0" xyz="0 0 0"/>
     <parent link="front_left_steer"/>
     <child link="front_left_drive"/>
-    <axis xyz="0 1 0"/>
+    <axis xyz="0 0 1"/>
     <limit effort="20" velocity="15"/>
   </joint>
   <joint name="front_right_drive_joint" type="continuous">
-    <origin rpy="0 0 0" xyz="0.0 0.01684 -0.041839"/>
+    <origin rpy="-1.570796 0 0" xyz="0 0 0"/>
     <parent link="front_right_steer"/>
     <child link="front_right_drive"/>
-    <axis xyz="0 1 0"/>
+    <axis xyz="0 0 1"/>
     <limit effort="20" velocity="15"/>
   </joint>
   <joint name="rear_left_drive_joint" type="continuous">
-    <origin rpy="0 0 0" xyz="0.0 0.01684 -0.04184"/>
+    <origin rpy="-1.570796 0 0" xyz="0 0 0"/>
     <parent link="rear_left_steer"/>
     <child link="rear_left_drive"/>
-    <axis xyz="0 1 0"/>
+    <axis xyz="0 0 1"/>
     <limit effort="20" velocity="15"/>
   </joint>
   <joint name="rear_right_drive_joint" type="continuous">
-    <origin rpy="0 0 0" xyz="0.0 0.01684 -0.04184"/>
+    <origin rpy="-1.570796 0 0" xyz="0 0 0"/>
     <parent link="rear_right_steer"/>
     <child link="rear_right_drive"/>
-    <axis xyz="0 1 0"/>
+    <axis xyz="0 0 1"/>
     <limit effort="20" velocity="15"/>
   </joint>
 </robot>

@@ -3,11 +3,9 @@
 
   <xacro:macro name="deux_left_hand_gazebo" params="prefix">
   
-    <xacro:property name="body_color" value="Gazebo/Silver" />
 
     <xacro:macro name="Link" params="reference">
       <gazebo reference="${reference}">
-      <material>${body_color}</material>
         <mu1>0.2</mu1>
         <mu2>0.2</mu2>
         <self_collide>true</self_collide>

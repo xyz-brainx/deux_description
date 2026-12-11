@@ -2,7 +2,6 @@
 <robot name="deux_body" xmlns:xacro="http://www.ros.org/wiki/xacro" >
 
   <xacro:macro name="deux_body_gazebo" params="prefix">
-    <xacro:property name="body_color" value="Gazebo/Silver" />
 
     <xacro:macro name="SimpleTransmission" params="trans joint actuator">
       <transmission name="${trans}">
@@ -19,7 +18,6 @@
 
     <xacro:macro name="Link" params="reference">
       <gazebo reference="${reference}">
-      <material>${body_color}</material>
         <mu1>0.2</mu1>
         <mu2>0.2</mu2>
         <self_collide>true</self_collide>
