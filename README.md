@@ -35,11 +35,17 @@ deux_description/
 │       └── right_hand/
 │           └── deux_right_hand.urdf.xacro  # 오른손 (독립 실행 가능)
 │
-├── meshes/                        # STL 메시 파일
+├── meshes/                        # OBJ 메시 파일 (+MTL 재질), visual/collision 공용
 │   └── common/
 │       ├── deux_body/
 │       ├── left_hand/
 │       └── right_hand/
+│
+├── gazebo/                        # Gazebo 설정 (transmission, 마찰)
+│   └── common/
+│       ├── deux_body/deux_body.gazebo.xacro
+│       ├── left_hand/deux_left_hand.gazebo.xacro
+│       └── right_hand/deux_right_hand.gazebo.xacro
 │
 ├── rviz/                          # RViz 설정 파일 (.rviz)
 │   ├── deux.rviz
@@ -48,11 +54,14 @@ deux_description/
 │   └── right_hand.rviz
 │
 ├── launch/                        # Launch 파일
-│   └── deux.launch.py             # RViz 시각화 + 조인트 제어
+│   ├── deux.launch.py             # RViz 시각화 + 조인트 제어
+│   └── gazebo.launch.py           # Gazebo 시뮬레이션
 │
 └── deux_description/
     └── __init__.py                # Python 패키지 모듈
 ```
+
+메시 원본 단위는 cm이며 URDF에서 `scale="0.01 0.01 0.01"`로 참조합니다.
 
 ## 사용 방법
 
@@ -60,6 +69,9 @@ deux_description/
 # 로봇 모델 선택 (기본값: deux)
 ros2 launch deux_description deux.launch.py robot:=deux
 # robot:= deux | deux_body | left_hand | right_hand
+
+# Gazebo 시뮬레이션 (robot 인자는 동일)
+ros2 launch deux_description gazebo.launch.py robot:=deux
 ```
 
 **RViz에서:**
